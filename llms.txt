@@ -25,8 +25,10 @@ although the app's own interface is English.
 - Reorders siblings and adjusts connecting lines and spacing.
 - Exports the tree as PDF (A4, Letter, A3, A1 or A0, or one full-size page),
   PNG, GEDCOM, or a JSON backup file the owner keeps.
-- Imports Kinestry backup files and Family Tree Builder .ftz archives, always
-  as a new tree, never over an existing one.
+- Imports GEDCOM (.ged) files from other family tree programs and websites,
+  Kinestry backup files and Family Tree Builder .ftz archives, always as a new
+  tree, never over an existing one. A GEDCOM import brings names, dates,
+  places and relationships; it does not bring photographs.
 - Shares a copy of a tree, photos included, with relatives as a file through
   any app on the phone (WhatsApp, email and so on), with a link to the app.
   The relative opens it in Kinestry as their own separate tree. Copies do not
