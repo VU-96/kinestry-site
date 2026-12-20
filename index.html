@@ -168,6 +168,17 @@
   .new-card ul{margin-top:18px;padding-left:20px}
   .new-card li{font-size:17px;line-height:1.5;color:var(--ink2);margin-top:8px}
   .new-card .note{margin-top:18px;font-size:15px;color:var(--ink3)}
+  @media (min-width:901px){
+    .new-card{max-width:none;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);
+      grid-template-areas:"ver list" "h2 list" "note list";grid-template-rows:auto auto 1fr;
+      grid-column-gap:64px;column-gap:64px;padding:44px 48px}
+    .new-card .ver{grid-area:ver}
+    .new-card h2{grid-area:h2}
+    .new-card .note{grid-area:note;align-self:end;margin-top:28px;max-width:30ch}
+    .new-card ul{grid-area:list;margin-top:0;padding-left:0;list-style:none;border-left:1px solid var(--hair);padding-left:40px}
+    .new-card li{margin-top:0;padding:14px 0;border-top:1px solid var(--hair2)}
+    .new-card li:first-child{border-top:0;padding-top:4px}
+  }
   @media (max-width:560px){.new-card{padding:26px 22px 24px}}
   #privacy{background:var(--pine);color:var(--cream);padding:150px 0;overflow:hidden}
   #privacy .container{max-width:1000px;text-align:center}
@@ -178,6 +189,15 @@
     display:inline-block;margin-top:36px;padding:9px 18px;border-radius:999px;font-size:15px;font-weight:600;
     color:var(--ochre-on-pine);border:1px solid rgba(217,168,98,.4);
   }
+  #privacy .check{margin-top:72px;text-align:left}
+  #privacy .check h3{font-family:var(--serif);font-weight:500;font-size:clamp(26px,3vw,34px);color:var(--cream);text-align:center}
+  #privacy .check ol{list-style:none;padding:0;margin-top:28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-gap:16px;gap:16px}
+  #privacy .check li{border:1px solid rgba(243,239,230,.18);border-radius:18px;padding:22px 20px}
+  #privacy .check b{display:block;color:var(--cream);font-size:17px;font-weight:600}
+  #privacy .check li p{margin:8px 0 0;font-size:15.5px;line-height:1.5;max-width:none}
+  #privacy .check a{color:var(--ochre-on-pine)}
+  @media (max-width:900px){#privacy .check ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:560px){#privacy .check ol{grid-template-columns:1fr}#privacy .check{margin-top:56px}}
   .features .head{max-width:760px}
   .voices{padding-bottom:40px}
   .bento{display:grid;grid-template-columns:repeat(6,1fr);grid-gap:20px;gap:20px;margin-top:64px;-webkit-perspective:1200px;perspective:1200px}
@@ -613,6 +633,15 @@
     <h2 class="big" id="privacy-h">We couldn't read your tree if we wanted to.</h2>
     <p data-a>Kinestry has no servers, no accounts, no analytics and no trackers. Your family's names, dates and photos live in one place: your phone. The Play Store listing says "No data collected" because there is nothing to collect it with.</p>
     <span class="label" data-a>Google Play data safety: No data collected</span>
+    <div class="check" data-a>
+      <h3>Don't take our word for it</h3>
+      <ol>
+        <li><b>Turn on airplane mode</b><p>Then use the app as normal: add people and photos, export a PDF. It all still works, because none of it needs the internet.</p></li>
+        <li><b>Why it can use the network</b><p>Android lists one network permission. It is there for Desktop Mode, which shows your tree on your laptop over your own <span class="nw">Wi-Fi</span>.</p></li>
+        <li><b>See the Play listing</b><p>Its <a href="https://play.google.com/store/apps/datasafety?id=com.kinestry.kinestry" rel="noopener">data safety page</a> on Google Play declares no data collected and no data shared.</p></li>
+        <li><b>Never locked in</b><p>Export GEDCOM at any time, the standard file every family tree program opens. If Kinestry ever went away, your tree would not.</p></li>
+      </ol>
+    </div>
   </div>
 </section>
 
